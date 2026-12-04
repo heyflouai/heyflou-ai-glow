@@ -10,7 +10,7 @@ export type Database = {
   // Allows to automatically instantiate createClient with right options
   // instead of createClient<Database, { PostgrestVersion: 'XX' }>(URL, KEY)
   __InternalSupabase: {
-    PostgrestVersion: "14.5"
+    PostgrestVersion: "13.0.5"
   }
   public: {
     Tables: {
@@ -23,6 +23,7 @@ export type Database = {
           updated_at: string
           vertical: string
         }
+        ComputedFields: never
         Insert: {
           app_id: string
           created_at?: string
@@ -60,6 +61,7 @@ export type Database = {
           sort_order: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           app_price?: number
           category: string
@@ -92,6 +94,7 @@ export type Database = {
           sort_order: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           category: string
           created_at?: string
@@ -131,6 +134,7 @@ export type Database = {
           utm_source: string | null
           website: string | null
         }
+        ComputedFields: never
         Insert: {
           company: string
           consent?: boolean
@@ -199,6 +203,7 @@ export type Database = {
           utm_source: string | null
           website: string | null
         }
+        ComputedFields: never
         Insert: {
           areas_of_interest?: string[] | null
           biggest_pain?: string | null
@@ -270,6 +275,7 @@ export type Database = {
           updated_at: string
           vertical: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           description: string
@@ -301,6 +307,7 @@ export type Database = {
           id: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           app_addon_price?: number
           created_at?: string
@@ -325,6 +332,7 @@ export type Database = {
           email: string
           id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -346,6 +354,7 @@ export type Database = {
           id: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           base_price?: number
           created_at?: string
