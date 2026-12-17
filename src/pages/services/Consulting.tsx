@@ -43,8 +43,8 @@ export default function Consulting() {
   return (
     <>
       <SEOHead
-        title="AI Strategy & Consulting | HeyFlou"
-        description="A structured 3-week paid consulting engagement that maps where AI fits in your business — readiness assessment, process map, AI roadmap, vendor selection, and implementation brief."
+        title="AI Consulting for Small Business | HeyFlou"
+        description="A structured 3-week paid consulting engagement that maps where AI fits in your business: readiness assessment, process map, AI roadmap, vendor selection, and implementation brief."
         canonical={getCanonicalUrl('/services/consulting')}
         jsonLd={buildServiceSchema({
           name: 'AI Strategy & Consulting',

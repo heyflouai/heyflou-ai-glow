@@ -14,24 +14,40 @@ const DOMAIN = 'https://heyflou.com';
 const START = '  <!-- BLOG:START (generated from src/content/blog, do not edit by hand) -->';
 const END = '  <!-- BLOG:END -->';
 
-const entry = (loc, lastmod, priority) =>
+// `alt` is { en, es } absolute URLs when the page has a translation: both
+// language versions then list the same reciprocal hreflang set.
+const entry = (loc, lastmod, priority, alt) =>
   [
     '  <url>',
     `    <loc>${loc}</loc>`,
     ...(lastmod ? [`    <lastmod>${lastmod}</lastmod>`] : []),
     '    <changefreq>monthly</changefreq>',
     `    <priority>${priority}</priority>`,
+    ...(alt
+      ? [
+          `    <xhtml:link rel="alternate" hreflang="en" href="${alt.en}"/>`,
+          `    <xhtml:link rel="alternate" hreflang="es-MX" href="${alt.es}"/>`,
+          `    <xhtml:link rel="alternate" hreflang="x-default" href="${alt.en}"/>`,
+        ]
+      : []),
     '  </url>',
   ].join('\n');
+
+const postAlt = (p) => {
+  if (!p.counterpartRoute) return undefined;
+  const [en, es] = p.lang === 'en' ? [p.route, p.counterpartRoute] : [p.counterpartRoute, p.route];
+  return { en: `${DOMAIN}${en}`, es: `${DOMAIN}${es}` };
+};
+const indexAlt = { en: `${DOMAIN}/blog`, es: `${DOMAIN}/es/blog` };
 
 const posts = getBlogPosts();
 const newest = (lang) => posts.filter((p) => p.lang === lang)[0]?.dateModified || '';
 
 const block = [
   START,
-  entry(`${DOMAIN}/blog`, newest('en'), '0.7'),
-  entry(`${DOMAIN}/es/blog`, newest('es'), '0.7'),
-  ...posts.map((p) => entry(`${DOMAIN}${p.route}`, p.dateModified, '0.6')),
+  entry(`${DOMAIN}/blog`, newest('en'), '0.7', indexAlt),
+  entry(`${DOMAIN}/es/blog`, newest('es'), '0.7', indexAlt),
+  ...posts.map((p) => entry(`${DOMAIN}${p.route}`, p.dateModified, '0.6', postAlt(p))),
   END,
 ].join('\n');
 

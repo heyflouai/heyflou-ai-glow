@@ -36,16 +36,16 @@ export default function Infrastructure() {
   return (
     <>
       <SEOHead
-        title="Custom AI Infrastructure for Your Industry | HeyFlou"
-        description="We design and build vertical platforms — CRMs, compliance layers, scheduling engines, and AI-powered reporting — for industries underserved by generic software."
+        title="Custom AI Infrastructure and Agentic Platforms | HeyFlou"
+        description="We design and build the platform your AI agents run on: CRMs, compliance layers, scheduling engines and AI-powered reporting, shaped around how your business works."
         canonical={getCanonicalUrl('/services/infrastructure')}
         jsonLd={buildServiceSchema({
           name: 'Custom AI Infrastructure',
           description:
-            'Design and build of vertical platforms — CRMs, compliance layers, scheduling engines, and AI-powered reporting — for industries underserved by generic software.',
+            'Design and build of the platform AI agents run on: CRMs, compliance layers, scheduling engines and AI-powered reporting, shaped around how the business works.',
           path: '/services/infrastructure',
           serviceType: 'Custom AI Infrastructure & Platform Build',
-          audienceType: 'Operators of vertical SMBs needing custom platforms',
+          audienceType: 'Small and medium businesses needing a custom platform',
         })}
       />
 

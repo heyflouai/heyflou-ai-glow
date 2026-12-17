@@ -38,7 +38,21 @@
 
 ## Guides
 
-- [How to Implement Agentic AI for Business Growth](/blog/agentic-ai-implementation-guide): Practical SMB playbook covering the difference between chatbots and AI agents, a 6-step implementation roadmap, ROI metrics, and common mistakes to avoid.
+- [What to Automate First in a Small Business](/blog/what-to-automate-first): A function-by-function method for picking the first workflow to automate, from scoring 12 real processes.
+- [How to Implement Agentic AI for Business Growth](/blog/agentic-ai-implementation-guide): How AI agents differ from chatbots, where they fit in a small business, and a 6-step roadmap to implement them.
+- [AI for Customer Service: What SMBs Can Automate](/blog/ai-customer-service-smb): Where AI agents replace human work in customer service, where they must not, and where to place the handoff to a person.
+- [Lead Capture and Follow-Up Automation That Works](/blog/lead-capture-automation): Why SMBs lose leads to slow response and inconsistent follow-up, and what a 300-leads-a-month system taught us.
+- [Scheduling and Intake Automation for Small Teams](/blog/automate-scheduling-intake): What automates cleanly in scheduling and client intake, what breaks, and why documenting the process comes first.
+- [Automating Invoicing and Payment Follow-Up](/blog/automate-invoicing-followup): Where to draw the line between automated payment reminders and human judgement.
+- [Blog](/blog): All guides. RSS feed at /rss.xml.
+
+## En español
+
+- [Inicio](/es): Automatización con IA para empresas en México.
+- [Servicios](/es/servicios): Agentes de IA, plataformas a la medida, asesoría y automatización personalizada.
+- [Casos de éxito](/es/casos-de-exito): Resultados reales de empresas que trabajan con HeyFlou.
+- [Blog](/es/blog): Las mismas guías en español. RSS en /es/rss.xml.
+- [Contacto](/es/contacto): Agenda una llamada gratis.
 
 ## Optional
 

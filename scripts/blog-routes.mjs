@@ -20,7 +20,7 @@ const parseFrontmatter = (raw) => {
   return data;
 };
 
-/** All markdown posts: { lang, slug, route, title, description, date, dateModified }. */
+/** All markdown posts: { lang, slug, route, title, description, date, dateModified, counterpartRoute }. */
 export function getBlogPosts() {
   const posts = [];
   for (const lang of ['en', 'es']) {
@@ -37,8 +37,17 @@ export function getBlogPosts() {
         description: fm.description || '',
         date: fm.date || '',
         dateModified: fm.dateModified || fm.date || '',
+        counterpart: fm.hreflangCounterpart || '',
       });
     }
+  }
+  // Resolve each post's translation (explicit hreflangCounterpart, else same slug).
+  for (const p of posts) {
+    const other = p.lang === 'es' ? 'en' : 'es';
+    const match =
+      posts.find((o) => o.lang === other && o.slug === p.counterpart) ||
+      posts.find((o) => o.lang === other && o.slug === p.slug);
+    p.counterpartRoute = match ? match.route : '';
   }
   return posts.sort((a, b) => (a.date < b.date ? 1 : -1));
 }

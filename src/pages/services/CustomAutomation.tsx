@@ -22,7 +22,7 @@ export default function CustomAutomation() {
   return (
     <>
       <SEOHead 
-        title="Custom AI Automations | Tailored Solutions for Any Business"
+        title="Custom AI Automation for Any Business | HeyFlou"
         description="Custom AI automation solutions for any business, any industry, any size. We build tailored workflows from scratch based on your unique needs."
         canonical={getCanonicalUrl('/services/custom')}
         jsonLd={serviceSchema}

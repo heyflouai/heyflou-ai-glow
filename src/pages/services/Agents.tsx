@@ -95,8 +95,8 @@ export default function Agents() {
   return (
     <>
       <SEOHead
-        title="AI Agents for Your Business | HeyFlou"
-        description="Deploy a team of AI agents trained on your specific workflows. Reply, scheduling, follow-up, billing, data, and reporting agents — running 24/7."
+        title="AI Agents for Small Business | HeyFlou"
+        description="Deploy a team of AI agents trained on your specific workflows. Reply, scheduling, follow-up, billing, data, and reporting agents, running 24/7."
         canonical={getCanonicalUrl('/services/agents')}
         jsonLd={serviceSchema}
       />

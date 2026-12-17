@@ -75,7 +75,7 @@ export const LOCALIZED_ROUTES: LocalizedRoute[] = [
     // TODO(copy): revisar título y descripción finales
     en: '/about',
     es: '/es/nosotros',
-    esTitle: 'Quiénes somos | HeyFlou',
+    esTitle: 'Quiénes somos | HeyFlou, agentes de IA y automatización',
     esDescription:
       'Somos un equipo que pone la IA a trabajar en empresas medianas y pequeñas de México, con foco en finanzas, operaciones, atención a clientes y marketing.',
   },
@@ -83,7 +83,7 @@ export const LOCALIZED_ROUTES: LocalizedRoute[] = [
     // TODO(copy): revisar título y descripción finales
     en: '/case-studies',
     es: '/es/casos-de-exito',
-    esTitle: 'Casos de éxito | HeyFlou',
+    esTitle: 'Casos de éxito de automatización con IA | HeyFlou',
     esDescription:
       'Resultados reales de empresas que ya trabajan con nosotros: horas recuperadas, procesos ordenados y equipos con más tiempo para vender.',
   },

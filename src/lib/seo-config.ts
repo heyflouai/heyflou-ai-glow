@@ -15,7 +15,7 @@ export const SITE_CONFIG = {
 
 export const DEFAULT_SEO = {
   title: "HeyFlou | AI Consulting for SMB Workflow Automation",
-  description: "AI agents and custom automation for SMBs — built around your finance, operations, customer service and marketing workflows. Industry-agnostic.",
+  description: "AI agents and custom automation for small and medium businesses, built around your finance, operations, customer service and marketing workflows.",
 } as const;
 
 /**
@@ -24,26 +24,26 @@ export const DEFAULT_SEO = {
 export const PAGE_SEO = {
   home: {
     title: "HeyFlou | AI Consulting for SMB Workflow Automation",
-    description: "AI agents and custom automation for SMBs — built around your finance, operations, customer service and marketing workflows. Industry-agnostic.",
+    description: "AI agents and custom automation for small and medium businesses, built around your finance, operations, customer service and marketing workflows.",
     path: "/",
   },
   services: {
-    title: "AI Automation Services for SMBs | HeyFlou",
-    description: "AI automation for finance, operations, customer service and marketing — AI agents, custom platforms and strategy for Mexican SMBs.",
+    title: "AI Automation Agency for Small Businesses | HeyFlou",
+    description: "AI automation for finance, operations, customer service and marketing: AI agents, custom platforms and strategy for Mexican SMBs.",
     path: "/services",
   },
   caseStudies: {
-    title: "Case Studies | HeyFlou",
+    title: "AI Automation Case Studies: Real SMB Results | HeyFlou",
     description: "Real HeyFlou builds: how SMBs cut response time, recovered hours per week, and automated finance, operations, customer service and marketing workflows.",
     path: "/case-studies",
   },
   about: {
-    title: "About | HeyFlou",
-    description: "HeyFlou builds AI agents and automation infrastructure for SMBs, organized by business function — finance, operations, customer service and marketing.",
+    title: "About HeyFlou | AI Agents and Automation for SMBs",
+    description: "HeyFlou builds AI agents and automation infrastructure for SMBs, organized by business function: finance, operations, customer service and marketing.",
     path: "/about",
   },
   contact: {
-    title: "Contact | HeyFlou",
+    title: "Contact HeyFlou | Book a Free AI Strategy Call",
     description: "Get in touch with HeyFlou to discuss AI automation for your business. Book a free strategy call or send us a message.",
     path: "/contact",
   },
@@ -56,6 +56,8 @@ export const ORGANIZATION_SCHEMA = {
   "@context": "https://schema.org",
   "@type": "Organization",
   "name": "HeyFlou",
+  // Spellings people actually type into Google for the brand (Search Console).
+  "alternateName": ["Hey Flou", "HeyFlou AI", "Flou AI"],
   "url": SITE_CONFIG.domain,
   "logo": {
     "@type": "ImageObject",
@@ -64,7 +66,7 @@ export const ORGANIZATION_SCHEMA = {
     "height": 512
   },
   "image": `${SITE_CONFIG.domain}/logo.png`,
-  "description": "HeyFlou builds AI agents, custom automation platforms and AI strategy for business functions — finance, operations, customer service and marketing.",
+  "description": "HeyFlou is an AI automation agency for small and medium businesses. It builds AI agents, custom automation platforms and AI strategy for four business functions: finance, operations, customer service and marketing.",
   "email": SITE_CONFIG.email,
   "founder": [
     { "@type": "Person", "name": "Samy Nakach", "jobTitle": "Co-Founder, CEO & Product" },
@@ -72,8 +74,20 @@ export const ORGANIZATION_SCHEMA = {
   ],
   "sameAs": [
     SITE_CONFIG.linkedIn,
-    "https://x.com/Heyflou_"
+    "https://x.com/Heyflou_",
+    "https://instagram.com/heyflou_ai"
   ],
+  "knowsAbout": [
+    "AI agents",
+    "Agentic AI",
+    "Business process automation",
+    "AI consulting for small business",
+    "Customer service automation",
+    "Lead capture automation",
+    "Invoicing and payment follow-up automation",
+    "Scheduling and intake automation"
+  ],
+  "areaServed": ["Mexico", "Latin America", "North America", "Europe"],
   "contactPoint": {
     "@type": "ContactPoint",
     "email": SITE_CONFIG.email,
@@ -95,7 +109,7 @@ export const SERVICE_SCHEMA = {
     "url": SITE_CONFIG.domain
   },
   "name": "AI Workflow Automation for SMBs",
-  "description": "AI agents, custom automation platforms and AI strategy for SMBs, organized by business function — finance, operations, customer service and marketing.",
+  "description": "AI agents, custom automation platforms and AI strategy for SMBs, organized by business function: finance, operations, customer service and marketing.",
   "audience": {
     "@type": "Audience",
     "audienceType": "Small and Medium Businesses",
