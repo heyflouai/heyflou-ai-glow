@@ -1,7 +1,6 @@
 import { useEffect, useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
 import { ChevronLeft, ChevronRight } from 'lucide-react';
-import { Link } from 'react-router-dom';
 import { PinContainer } from '@/components/ui/3d-pin';
 import { useTranslation } from '@/i18n';
 import theraflouMark from '@/assets/theraflou-mark.svg';
@@ -63,13 +62,15 @@ export default function InfrastructureCaseCarousel() {
         />
       ),
       footer: (
-        <Link
-          to="/#theraflou"
+        <a
+          href="https://theraflou.com"
+          target="_blank"
+          rel="noopener noreferrer"
           className="inline-flex items-center transition-opacity hover:opacity-80"
           style={{ fontFamily: INTER, fontWeight: 600, color: '#1FA6C1', fontSize: 15 }}
         >
           {c.cards.theraflou.link}
-        </Link>
+        </a>
       ),
     },
     {

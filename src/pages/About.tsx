@@ -396,13 +396,15 @@ export default function About() {
                   >
                     {a.theraflouDesc}
                   </p>
-                  <Link
-                    to="/services/agents#theraflou"
+                  <a
+                    href="https://theraflou.com"
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="mt-8 inline-flex items-center gap-2 text-[15px] text-[#5CB3E8] hover:text-white transition-colors"
                     style={{ fontFamily: INTER, fontWeight: 600 }}
                   >
                     {a.theraflouCta} <ArrowRight className="w-4 h-4" />
-                  </Link>
+                  </a>
                 </div>
               </div>
             </div>

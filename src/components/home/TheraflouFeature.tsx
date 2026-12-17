@@ -64,7 +64,7 @@ export const TheraflouFeature = () => {
             </p>
 
             <a
-              href="https://theraflou.heyflou.com"
+              href="https://theraflou.com"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 px-5 py-2.5 text-sm font-medium text-foreground border border-hf-teal/50 rounded-full transition-all duration-300 hover:border-hf-teal hover:bg-hf-teal/5 hover:shadow-[0_0_20px_rgba(6,182,212,0.25)]"

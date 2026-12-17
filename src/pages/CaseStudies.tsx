@@ -218,7 +218,7 @@ export default function CaseStudies() {
                   <StatBlock stat={{ value: '100%', label: 'patient data', desc: 'in one secure system' }} />
                 </div>
                 <a
-                  href="https://theraflou.heyflou.com"
+                  href="https://theraflou.com"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="mt-7 inline-flex items-center gap-2 text-[16px]"
