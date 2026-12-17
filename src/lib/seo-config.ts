@@ -14,7 +14,7 @@ export const SITE_CONFIG = {
 } as const;
 
 export const DEFAULT_SEO = {
-  title: "HeyFlou | AI Consulting for SMB Workflow Automation",
+  title: "HeyFlou | AI Automation Agency for Small Businesses",
   description: "AI agents and custom automation for small and medium businesses, built around your finance, operations, customer service and marketing workflows.",
 } as const;
 
@@ -23,12 +23,12 @@ export const DEFAULT_SEO = {
  */
 export const PAGE_SEO = {
   home: {
-    title: "HeyFlou | AI Consulting for SMB Workflow Automation",
+    title: "HeyFlou | AI Automation Agency for Small Businesses",
     description: "AI agents and custom automation for small and medium businesses, built around your finance, operations, customer service and marketing workflows.",
     path: "/",
   },
   services: {
-    title: "AI Automation Agency for Small Businesses | HeyFlou",
+    title: "AI Automation Services for Small Businesses | HeyFlou",
     description: "AI automation for finance, operations, customer service and marketing: AI agents, custom platforms and strategy for Mexican SMBs.",
     path: "/services",
   },
